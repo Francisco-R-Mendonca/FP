@@ -1,7 +1,6 @@
-# Projeto de FP
-Este projeto consiste no desenvolvimento de um programa em Python que permite jogar Go. 
-O objetivo é aplicar conceitos de programação através da definição de tipos abstratos de 
-dados para representar e manipular a informação do jogo, bem como a implementação das 
-funções necessárias para gerir a lógica e as regras do Go
+# Foundations of Programming Project
+This project consists of developing a Python program that allows users to play Go.
 
-Avaliacao: 19.08/20
+The objective is to apply programming concepts by defining abstract data types to represent and manipulate game information, as well as implementing the necessary functions to manage the game's logic and rules.
+
+Grade: 19.08/20
